@@ -1,0 +1,118 @@
+ALUATING PARAMETERS FOR PROMPT SUCCESS
+ 
+*Temperature 
+*Top-p Nucleus sampling
+*Max tokens
+*Frequency
+ 
+ 
+--->Temperature:
+       write a single line description of a sunrise 
+generate the output for the above prompt with low temp 0.2,with med temp 0.7,with high temp 1.0
+ 
+    high temp
+ 
+----->Top-p nucleus sampling:
+           suggest a tagline for an e-commerce app with top-p=0.3 ,top-p=0.6 ,top-p=0.9
+top-p=0.9
+ 
+------>Max tokens
+ 
+explain what is java with max token 15,50,150 
+max 150
+ 
+------>Frequency penalty
+ 
+        This system uses repetition because repetition improves clarity, and repetition keeps the message clear and clear. generate the output with frequency penalty 0.0,0.3,0.5
+ 
+  0.5 reduces the repeated words
+ 
+------>presence penalty
+        tell me about benefits of cloud computing with presence penalty 0.0,0.4,0.8
+  0.8 high penalty, strong novelty)
+ 
+  
+   PARAMETERS                                    CONTROLS
+     TEMP                                    CREATIVITY VS CONSISTENCY 
+     TOP-P                                   WORD CHOICE DIVERSITY
+     MAX TOKENS                              LENGTH OF OUTPUT
+     FREQUENCY PENALTY                       REPEATED WORDS
+     PRESENCE PENALTY                        REPEATED IDEAS 
+
+
+
+PROMPT FRAMEWORKS
+*clear framework[consise,logical,explict,adaptive,reflective]
+consise-explain java collection
+logical-start with defination ,then type ,then use cases
+explicit-include examples of list,set,map
+adaptive-assume the reader is a begginer
+reflective-end with when to use each
+--->*4S framewoek[simplicity,structure,specificity,sensitivity]
+explain exception handling in python
+simplicity:use simple language
+structure:defination->types->example
+specificity:cover try,catch and except finally
+sensitivity:avoid extra details
+
+
+-->ASK framework[action,style,key details]
+Help me to learn sql joins
+action-explain 
+style-beginerr frdly ,step by step
+key details-inner join,left join with exples
+
+
+
+FRAME WORK                      FULL FORM                    WHEN TO USE
+clear                         condise,logical,explicit        if we want high quality and thaughtful answers
+                                 adaptive,reflective           
+4S                            simplicity,structure,               when we want clarity and structure
+                                specificity nad sensitivity
+
+ASK                       Action,style and key details              when we want quick and contraol outputs
+
+rOLE BASED                       -----------                       WQHEN WE WANT EXPERT STYLE RESPONSE
+
+PROMPT CLASSIFICATION:It stands for purpose role output format  mode of interaction,pursona,tone
+p-purpose:summarize reasarch artivcle in simple language
+
+r-role:act as a senior legal advisor
+
+o-output format:written five bullet points with one key take away
+
+m-mode of interaction:give single response
+
+p-persona:act like a mentor
+
+t-tone:keep the professional tone
+ 
+classifcation
+
+zero short prompting
+
+one shot prompting
+
+few short prompting
+
+chain off prompting
+
+re-act prompting
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
